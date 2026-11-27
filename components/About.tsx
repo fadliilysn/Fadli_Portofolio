@@ -120,7 +120,7 @@ export default function About() {
                 </h3>
                 <span className="inline-flex items-center gap-1 rounded-full border border-accent/30 bg-accent/10 px-2.5 py-0.5 text-xs font-semibold text-accent">
                   <Award size={12} />
-                  IPK: 3.88
+                  IPK: 3.89
                 </span>
               </div>
               <p className="mt-1 text-[13.5px] leading-relaxed text-muted">
@@ -131,7 +131,7 @@ export default function About() {
           </div>
           <div className="flex shrink-0 items-center gap-2 text-xs font-medium text-muted">
             <Calendar size={14} className="text-accent" />
-            <span>2022 — Sekarang (Tingkat Akhir)</span>
+            <span>2022 — 2026</span>
           </div>
         </div>
       </div>

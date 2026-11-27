@@ -25,6 +25,48 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "E-Kredit",
+    title: "E-Kredit",
+    category: "web",
+    summary: "Platform digital untuk memfasilitasi proses pengajuan kredit kendaraan secara online.",
+    description:
+      "E-Kredit membantu pengguna mengajukan kredit kendaraan secara digital. Aplikasi ini dirancang untuk memberikan pengalaman pengajuan yang mudah dan efisien, dengan integrasi sistem backend yang kuat dan antarmuka pengguna yang ramah.",
+    role: "Personal project",
+    tech: ["python", "Flask", "Sqlite", "Jinja2", "Tailwind CSS", "JavaScript"],
+    github: "https://github.com/fadliilysn/E-Kredit-Sistem-Pengajuan-Approval-Kredit-Kendaraan",
+    demo: "",
+    image: "/images/prjct/e-kredit/role-selector.png",
+    images: [
+      "/images/prjct/e-kredit/dashboard-marketing.png", 
+      "/images/prjct/e-kredit/form-pengajuan-1.png",
+      "/images/prjct/e-kredit/form-pengajuan-2.png", 
+      "/images/prjct/e-kredit/approval-supervisor.png", 
+      "/images/prjct/e-kredit/dashboard-backoffice.png",
+    ],
+    featured: false,
+  },
+  {
+    slug: "nuanscent",
+    title: "Nuanscent",
+    category: "web",
+    summary: "Katalog dan rekomendasi parfum lokal dengan quiz pencocokan preferensi.",
+    description:
+      "Aplikasi katalog dan rekomendasi parfum lokal dengan arsitektur terpisah antara frontend (React, TypeScript, Vite) dan REST API backend (Laravel 12, PostgreSQL). Fitur utamanya meliputi pencarian dan filter katalog, quiz rekomendasi dengan penjelasan 'Kenapa cocok?', perbandingan produk berdampingan, dan panel admin berbasis Filament untuk mengelola data parfum.",
+    role: "Personal project",
+    tech: ["React", "TypeScript", "Vite", "Laravel 12", "PostgreSQL", "Filament"],
+    github: "https://github.com/fadliilysn/Nuanscent",
+    image: "/images/prjct/Nuanscent/home-nuanscent.png",
+    images: [
+      "/images/prjct/Nuanscent/home-nuanscent.png",
+      "/images/prjct/Nuanscent/quiz-nuanscent.png",
+      "/images/prjct/Nuanscent/katalog-nuanscent.png",
+      "/images/prjct/Nuanscent/brand-nuanscent.png",
+      "/images/prjct/Nuanscent/guide-nuanscent.png",
+      "/images/prjct/Nuanscent/admin-nuanscent.png",
+    ],
+    featured: false,
+  },
+  {
     slug: "promosiin",
     title: "PromosiIn",
     category: "web",
@@ -55,20 +97,6 @@ export const projects: Project[] = [
     featured: false,
   },
   {
-    slug: "nuanscent",
-    title: "Nuanscent",
-    category: "web",
-    summary: "Katalog dan rekomendasi parfum lokal dengan quiz pencocokan preferensi.",
-    description:
-      "Aplikasi katalog dan rekomendasi parfum lokal dengan arsitektur terpisah antara frontend (React, TypeScript, Vite) dan REST API backend (Laravel 12, PostgreSQL). Fitur utamanya meliputi pencarian dan filter katalog, quiz rekomendasi dengan penjelasan 'Kenapa cocok?', perbandingan produk berdampingan, dan panel admin berbasis Filament untuk mengelola data parfum.",
-    role: "Personal project",
-    tech: ["React", "TypeScript", "Vite", "Laravel 12", "PostgreSQL", "Filament"],
-    github: "https://github.com/fadliilysn/Nuanscent",
-    image: "/images/prjct/Nuanscent/home-nuanscent.png",
-    images: ["/images/prjct/Nuanscent/home-nuanscent.png", "/images/prjct/Nuanscent/quiz-nuanscent.png", "/images/prjct/Nuanscent/katalog-nuanscent.png", "/images/prjct/Nuanscent/brand-nuanscent.png", "/images/prjct/Nuanscent/guide-nuanscent.png", "/images/prjct/Nuanscent/admin-nuanscent.png"],
-    featured: false,
-  },
-  {
     slug: "antrian-digital",
     title: "Antrian Digital",
     category: "web",
@@ -79,7 +107,13 @@ export const projects: Project[] = [
     tech: ["Laravel", "Blade", "MySQL"],
     github: "https://github.com/fadliilysn/antrian_digital",
     image: "/images/prjct/antrian_digital/homepage.png",
-    images: ["/images/prjct/antrian_digital/homepage.png", "/images/prjct/antrian_digital/customer-view.png", "/images/prjct/antrian_digital/display-monitor.png", "/images/prjct/antrian_digital/admin-dashboard.png", "/images/prjct/antrian_digital/queue-management.png"],
+    images: [
+      "/images/prjct/antrian_digital/homepage.png",
+      "/images/prjct/antrian_digital/customer-view.png",
+      "/images/prjct/antrian_digital/display-monitor.png",
+      "/images/prjct/antrian_digital/admin-dashboard.png",
+      "/images/prjct/antrian_digital/queue-management.png",
+    ],
     featured: false,
   },
   {

@@ -8,7 +8,7 @@ const stats = [
   { value: "5+", label: "Project portfolio" },
   { value: "4+", label: "Sertifikasi relevan" },
   { value: "1", label: "Pengalaman internship" },
-  { value: "3.88", label: "IPK terakhir" },
+  { value: "3.89", label: "IPK terakhir" },
 ];
 
 const focusAreas = [
@@ -38,7 +38,7 @@ const focusAreas = [
 const devSnippet = `{
   "developer": "Muhamad Fadli Ilyaasin",
   "status": "Final-year Student @ USB YPKP",
-  "ipk": 3.88,
+  "ipk": 3.89,
   "location": "Bandung, ID",
   "specialties": ["Backend", "Frontend", "Data & ML"],
   "availableForHire": true
@@ -51,7 +51,7 @@ export default function Hero() {
 
   const handleDownloadCv = async (e: React.MouseEvent<HTMLAnchorElement>) => {
     try {
-      const res = await fetch("/CV-Muhamad-Fadli-Ilyaasin.pdf", { method: "HEAD" });
+      const res = await fetch("/CV-Muhamad Fadli Ilyaasin.pdf", { method: "HEAD" });
       if (!res.ok) {
         e.preventDefault();
         setCvAlert("File CV sedang dalam pembaruan. Silakan hubungi via email untuk resume terbaru.");
