@@ -67,6 +67,17 @@ export const certifications: Certification[] = [
     image: "/images/certs/ai-dicoding.png",
   },
   {
+    slug: "ai-class-asean",
+    title: "AI Class: Artificial Intelligence for ASEAN",
+    issuer: "AI Class ASEAN",
+    date: "2026",
+    description:
+      "Mempelajari dasar-dasar kecerdasan buatan, termasuk konsep, algoritma, dan membangun future-ready skills",
+    credentialUrl: "",
+    skills: ["AI", "Fundamental AI", "AI Ethics"],
+    image: "/images/certs/aiclassasean.png",
+  },
+  {
     slug: "memulai-pemrograman-dengan-python",
     title: "Memulai Pemrograman dengan Python",
     issuer: "Dicoding",
