@@ -78,7 +78,7 @@ export const projects: Project[] = [
     image: "/images/prjct/odoo-textile_management/module-info.png",
     images: [
       "/images/prjct/odoo-textile_management/production_order_list.png", 
-      "/images/prjct/odoo-textile_management/productio_order_form.png"
+      "/images/prjct/odoo-textile_management/production_order_form.png"
     ],
     featured: false,
   },
