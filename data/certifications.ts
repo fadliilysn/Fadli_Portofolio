@@ -4,7 +4,7 @@ export interface Certification {
   issuer: string;
   date: string;
   description: string;
-  credentialUrl: string;
+  credentialUrl?: string;
   skills: string[];
   image?: string; // taruh file di /public/images/certs/, contoh: "/images/certs/mos-excel.png"
 }
@@ -73,7 +73,6 @@ export const certifications: Certification[] = [
     date: "2026",
     description:
       "Mempelajari dasar-dasar kecerdasan buatan, termasuk konsep, algoritma, dan membangun future-ready skills",
-    credentialUrl: "",
     skills: ["AI", "Fundamental AI", "AI Ethics"],
     image: "/images/certs/aiclassasean.png",
   },

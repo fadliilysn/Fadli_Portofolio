@@ -124,21 +124,22 @@ export default function CertificationDetail({
           {/* ── Right Sidebar ── */}
           <aside className="h-fit space-y-4">
 
-            {/* Credential Link */}
-            <div className="rounded-2xl border border-border bg-card p-5 shadow-sm">
-              <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-muted">
-                Verifikasi
-              </p>
-              <a
-                href={cert.credentialUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="flex items-center justify-center gap-2 rounded-xl bg-accent py-2.5 text-sm font-semibold text-accent-ink shadow-md shadow-accent/20 transition-all hover:shadow-lg hover:shadow-accent/25"
-              >
-                <ExternalLink size={15} />
-                Lihat Kredensial Resmi
-              </a>
-            </div>
+            {cert.credentialUrl && (
+              <div className="rounded-2xl border border-border bg-card p-5 shadow-sm">
+                <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-muted">
+                  Verifikasi
+                </p>
+                <a
+                  href={cert.credentialUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center justify-center gap-2 rounded-xl bg-accent py-2.5 text-sm font-semibold text-accent-ink shadow-md shadow-accent/20 transition-all hover:shadow-lg hover:shadow-accent/25"
+                >
+                  <ExternalLink size={15} />
+                  Lihat Kredensial Resmi
+                </a>
+              </div>
+            )}
 
             {/* Info Card */}
             <div className="rounded-2xl border border-border bg-card p-5 shadow-sm">
